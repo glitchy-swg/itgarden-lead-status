@@ -1,0 +1,20 @@
+{
+  "name": "itgarden-work",
+  "interface": {
+    "displayName": "IT Garden · Sales"
+  },
+  "plugins": [
+    {
+      "name": "itgarden-lead-status-live",
+      "source": {
+        "source": "local",
+        "path": "./plugins/itgarden-lead-status-live"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

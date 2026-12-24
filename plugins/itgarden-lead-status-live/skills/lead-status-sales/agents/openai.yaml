@@ -1,0 +1,6 @@
+interface:
+  display_name: "Статус лидов · Sales"
+  short_description: "Сводка по ответам, встречам и задачам IT Garden"
+  default_prompt: "Используй $lead-status-sales и покажи, кто сейчас ждёт ответа. Приложи ссылки через Sales."
+policy:
+  allow_implicit_invocation: true
