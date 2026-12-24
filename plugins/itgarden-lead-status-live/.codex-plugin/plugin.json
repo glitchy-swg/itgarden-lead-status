@@ -1,14 +1,14 @@
 {
   "name": "itgarden-lead-status-live",
-  "version": "1.2.0",
-  "description": "Сверяет заявки из Telegram-бота Tilda Forms с рабочими чатами Александра. Показывает пропущенные договорённости, вопросы без ответа и ограничения через Sales.",
+  "version": "1.3.0",
+  "description": "По запросу проверяет, кто сейчас ждёт ответа в рабочих чатах Александра. Учитывает договорённости, ограничения и заявки Telegram-бота Tilda Forms через Sales.",
   "skills": "./skills/",
   "interface": {
     "displayName": "Статус лидов · Sales",
-    "shortDescription": "Договорённости, пропуски и заявки Tilda Forms в Telegram",
+    "shortDescription": "Кому ответить сейчас, договорённости и заявки в Telegram",
     "category": "Productivity",
     "defaultPrompt": [
-      "Кому сейчас ответить в Telegram? Отдели спорные случаи.",
+      "Кому прямо сейчас нужно ответить в Telegram? Проверь заново.",
       "Кого мы пропустили за прошлую неделю? Кому уже написали позже?",
       "Сверь заявки Tilda Forms с Telegram за семь дней. Где нет чата или исходящего?"
     ]

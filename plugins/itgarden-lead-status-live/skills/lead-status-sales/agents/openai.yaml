@@ -1,6 +1,6 @@
 interface:
   display_name: "Статус лидов · Sales"
   short_description: "Переписки, обещания и заявки Tilda Forms в Telegram"
-  default_prompt: "Используй $lead-status-sales. Кому сейчас ответить и какие договорённости мы пропустили? Дай ссылки через Sales."
+  default_prompt: "Используй $lead-status-sales. Проверь Telegram заново. Кому сейчас нужно ответить?"
 policy:
   allow_implicit_invocation: true
